@@ -1,0 +1,136 @@
+body{
+    background-color: rgb(154, 222, 252);
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+
+
+h1{
+    width: 100%;
+    height: 30px;
+    background-color: aqua;
+    font-size: 30px;
+    color: black;
+    text-align: center;
+}
+
+.contenedor{
+    width: 100%;
+    display: grid;
+    grid-auto-rows: 200px;
+    gap: 15px;
+}
+
+@media(min-width:390px){
+    @media (min-width: 390px) {
+    .contenedor {
+        margin-top: 60px;
+        margin-left: -45px;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .contenedor1{
+            transform: rotate(-35deg);
+        }
+
+        .contenedor2{
+            transform: rotate(35deg);
+        }
+
+        .contenedor3{
+            transform: rotate(-35deg);
+        }
+}
+}
+
+@media(min-width:768px){
+    .contenedor{
+        margin-top: 60px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr) ;
+
+        .contenedor1{
+    transform: rotate(-35deg);
+    transition: 1s ease;
+}
+
+.contenedor1:hover{
+    transform: rotate(0deg);
+    transition: 1s ease;
+}
+
+.contenedor2{
+    transform: rotate(35deg);
+    transition: 1s ease;
+}
+
+.contenedor2:hover{
+    transform: rotate(0deg);
+    transition: 1s ease;
+}
+
+.contenedor3{
+    transform: rotate(-35deg);
+    transition: 1s ease;
+}
+
+.contenedor3:hover{
+    transform: rotate(0deg);
+    transition: 1s ease;
+}
+    }
+}
+
+
+@media(min-width:1200px){
+    .contenedor{
+        margin-top: 60px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr) ;
+
+        .contenedor1{
+    transform: rotate(-35deg);
+    transition: 1s ease;
+}
+
+.contenedor1:hover{
+    transform: rotate(0deg);
+    transition: 1s ease;
+}
+
+.contenedor2{
+    transform: rotate(35deg);
+    transition: 1s ease;
+}
+
+.contenedor2:hover{
+    transform: rotate(0deg);
+    transition: 1s ease;
+}
+
+.contenedor3{
+    transform: rotate(-35deg);
+    transition: 1s ease;
+}
+
+.contenedor3:hover{
+    transform: rotate(0deg);
+    transition: 1s ease;
+}
+    }
+}
+
+
+img{
+    width: 50%;
+    height: 100%;
+    margin-left: 25%;
+    outline: 10px solid white;
+    border: 10px solid white;
+    box-shadow: 0 10px 10px greenyellow;
+    border-radius: 10px;
+    
+}
